@@ -1,0 +1,50 @@
+{
+  "flows": [
+    {
+      "channel": "YouTube",
+      "headline": "Where to find the best stock ideas? Right here.",
+      "paywall_opens_on": "Premium Annual, under “Unlock every ‘Strong Buy’ idea in Growth”, after their ‘Strong Buy’ list with names locked",
+      "note": "asks “What kind of stock ideas are you after?” and shows Premium Annual next to Premium Monthly, $24.92 a month written out"
+    },
+    {
+      "channel": "Meta",
+      "headline": "The story behind every stock you follow",
+      "paywall_opens_on": "Yearly, after Portfolio 1 with their stocks and the Quant Rating column locked",
+      "note": "Add Symbols to Follow with TSLA already picked; a Free vs Premium paywall: “See the Quant rating on TSLA and every stock you follow”"
+    },
+    {
+      "channel": "Apple Ads",
+      "term": "ai stock research",
+      "headline": "Stock research, answered.",
+      "paywall_opens_on": "Premium Annual, after their question in Ask Seeking Alpha and the AI-powered report outline",
+      "note": "proof first: 4.8 from 127K ratings, “Join 2M+ investors” and an App Store review above both plans"
+    }
+  ],
+  "prices": {
+    "yearly": "$299",
+    "monthly": "$49",
+    "trial": "none",
+    "source": "US App Store listing, In-App Purchases (“Premium Annual” $299.00, “Premium Monthly” $49.00)"
+  },
+  "today": {
+    "text": "every install gets the notification prompt and a sign-up, then “Smarter Investing Starts with Premium” and “Become a Premium member” at $299 a year, before adding a single stock",
+    "source": "audit_frames"
+  },
+  "asks": [
+    "What kind of stock ideas are you after?",
+    "Add Symbols to Follow",
+    "What should Seeking Alpha research first?"
+  ],
+  "paywall": {
+    "headline": "Unlock every ‘Strong Buy’ idea in Growth",
+    "uses_answers": true
+  },
+  "rebuild": "each ad and search opens its own first launch: one question, a first win before the price, a paywall that names what they came for, Premium Monthly when they close it, and the account asked for last",
+  "ideas": [
+    {"n": 1, "title": "Open on the ad’s promise, ask for the account last", "screen": "Arrive", "outcome": "CR +5–10%"},
+    {"n": 2, "title": "One question, and the paywall names the answer", "screen": "One question", "outcome": "CR +10–15%"},
+    {"n": 3, "title": "Build their list before the price", "screen": "First win", "outcome": "CR +10–20%"},
+    {"n": 4, "title": "Show both plans and the annual math", "screen": "Paywall", "outcome": "CR +5–15% · ARPU +10–15%"},
+    {"n": 5, "title": "When they close it, offer the month, not a second paywall", "screen": "If they close", "outcome": "CR +5–10%"}
+  ]
+}
